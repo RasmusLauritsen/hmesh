@@ -4,7 +4,7 @@ For CLI usage and API references, see [README.md](README.md).
 
 ## Build from source
 
-Requires Go 1.26.10 or newer (including standard-library security fixes).
+Requires Go 1.26.12 or newer (including standard-library security fixes).
 
 ```bash
 git clone https://github.com/RasmusLauritsen/hmesh.git
