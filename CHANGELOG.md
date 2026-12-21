@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/RasmusLauritsen/hmesh/compare/v0.4.1...v0.4.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** patch Go security issues and bundle dependency updates ([acc3913](https://github.com/RasmusLauritsen/hmesh/commit/acc3913883edc5e00dfbddf04ae0884479072bf7))
+
 ## [0.4.1](https://github.com/RasmusLauritsen/hmesh/compare/v0.4.0...v0.4.1) (2026-11-18)
 
 
