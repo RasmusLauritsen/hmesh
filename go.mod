@@ -11,7 +11,7 @@ require (
 
 require (
 	charm.land/bubbles/v2 v2.2.2 // indirect
-	charm.land/bubbletea/v2 v2.4.2 // indirect
+	charm.land/bubbletea/v2 v2.5.0 // indirect
 	charm.land/lipgloss/v2 v2.1.2 // indirect
 	github.com/atotto/clipboard v0.1.4 // indirect
 	github.com/bits-and-blooms/bitset v1.30.3 // indirect
